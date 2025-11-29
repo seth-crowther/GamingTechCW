@@ -1,0 +1,4 @@
+- Click CODE > Download zip and extract it
+- Open up Unity Hub, project uses version 6000.0.60f1 so you'll need that version downloaded.
+- Click Add > Add project from disk > select the extracted folder
+- Once the project is opened, select File > Open Scene > MainMenu.scene to start on the main menu or Open MainGame.scene to just see the game directly
